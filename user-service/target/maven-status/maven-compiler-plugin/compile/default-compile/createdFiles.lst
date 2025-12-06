@@ -1,0 +1,8 @@
+ma\gov\pfe\userservice\mappers\UserMapper.class
+ma\gov\pfe\userservice\web\UserController.class
+ma\gov\pfe\userservice\services\UserServiceImpl.class
+ma\gov\pfe\userservice\repositories\UserRepository.class
+ma\gov\pfe\userservice\entities\UserEntity.class
+ma\gov\pfe\userservice\dtos\UserDto.class
+ma\gov\pfe\userservice\services\IUserService.class
+ma\gov\pfe\userservice\UserServiceApplication.class

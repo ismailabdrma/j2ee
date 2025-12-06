@@ -1,0 +1,4 @@
+global:
+  params:
+    p1: val1
+    p2: val2
